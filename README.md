@@ -1,5 +1,3 @@
-# StackConnect
-
 **Your App Store Connect and Firebase, always in your pocket.**
 
 StackConnect brings together everything you need to manage your apps — reviews, analytics, releases, and Firebase — in one beautiful iOS app. No more logging in through a browser. No more switching between tools. Just open, tap, and stay in control.
